@@ -8,4 +8,4 @@ URL:https://pandas.pydata.org/Pandas_Cheat_Sheet.pdf
 
 It tells us how to use Pandas in Python.
 
-How to use: import Pandas as pd.
+How to use: import Pandas as pd
